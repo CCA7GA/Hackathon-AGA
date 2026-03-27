@@ -3,3 +3,4 @@ hackathon_aga/
 aga-fastapi/
 __pycache__/
 *.pyc
+scripts/
